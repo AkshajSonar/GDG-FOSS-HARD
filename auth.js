@@ -1,5 +1,7 @@
 'use strict';
 
+const crypto = require('crypto');
+
 const users = {};
 const sessions = {};
 
