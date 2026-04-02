@@ -1,5 +1,5 @@
 'use strict';
 
-const { users, sessions, hashPassword, generateToken, validateInput } = require('./auth');
+const { users, sessions } = require('./auth');
 
 module.exports = {};
