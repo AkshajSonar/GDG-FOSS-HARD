@@ -1,0 +1,6 @@
+{
+  "name": "gdg-login-assignment",
+  "version": "1.0.0",
+  "description": "Login system — git rebase assignment",
+  "main": "login.js"
+}
