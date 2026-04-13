@@ -34,7 +34,7 @@ jobs:
   grade:
     name: Grade Submission
     runs-on: ubuntu-latest
-    if: github.event.workflow_run.event == 'pull_request_target'
+    if: github.event.workflow_run.event == 'pull_request'
 
     steps:
       - name: Read PR metadata
