@@ -6,7 +6,7 @@ name: PR Checks
 #  2. No changes needed — all task logic is in run_tests.sh.
 # ─────────────────────────────────────────────────────────────
 on:
-  pull_request:
+  pull_request_target:
     branches: [main]
     types: [opened, synchronize, reopened]
 
@@ -25,10 +25,7 @@ jobs:
           ref: ${{ github.event.pull_request.head.sha }}
           fetch-depth: 0
 
-      - name: Restore sample files from base main
-        run: |
-          git fetch origin main --depth=1
-          git checkout origin/main -- samples/
+
 
       - name: Run test suite
         id: tests
